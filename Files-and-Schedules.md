@@ -23,6 +23,6 @@ Task state lives under `~/.dsh/work/`; individual workspaces are under `~/.dsh/w
 
 The PC and harness must be running. If the scheduled time passes while they are offline, an overdue task starts after the harness returns. A repeated task schedules its next occurrence after successful completion; a failed or paused occurrence does not silently create more copies.
 
-Browser notifications are optional and require the page to stay open. Completion and question alerts also appear inside Work.
+Browser notifications are optional. On supported devices, a service worker can notify you even when the Work tab is closed, while the host and harness remain online. Set this up under **Memory & preferences → Notifications on this device**; see [Identity and access](https://github.com/thejoelrobinson/seek-stack/wiki/Identity-and-Access). Completion and question alerts also appear inside Work.
 
 Related: [Tasks and conversations](https://github.com/thejoelrobinson/seek-stack/wiki/Tasks-and-Conversations) · [Troubleshooting](https://github.com/thejoelrobinson/seek-stack/wiki/Troubleshooting)

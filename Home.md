@@ -18,6 +18,7 @@ Seek Work is the personal workspace included with seek-stack. It runs on the Dee
 | Link other apps or use Discord | [Connections](https://github.com/thejoelrobinson/seek-stack/wiki/Connections) |
 | Set up and use the local image studio | [Images](https://github.com/thejoelrobinson/seek-stack/wiki/Images) |
 | Edit preferences, review learned notes, or generate ideas | [Memory and ideas](https://github.com/thejoelrobinson/seek-stack/wiki/Memory-and-Ideas) |
+| Change the character, manage sign-ins, or enable notifications | [Identity and access](https://github.com/thejoelrobinson/seek-stack/wiki/Identity-and-Access) |
 | Resolve common problems | [Troubleshooting](https://github.com/thejoelrobinson/seek-stack/wiki/Troubleshooting) |
 
 The [main repository](https://github.com/thejoelrobinson/seek-stack) covers the stack installer, model, tunnel, and developer architecture. These wiki pages cover the Work app as shipped in version 0.3.0. Optional integrations contact their respective services; the core model runs locally.

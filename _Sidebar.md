@@ -10,4 +10,5 @@
 - [Connections](https://github.com/thejoelrobinson/seek-stack/wiki/Connections)
 - [Images](https://github.com/thejoelrobinson/seek-stack/wiki/Images)
 - [Memory and ideas](https://github.com/thejoelrobinson/seek-stack/wiki/Memory-and-Ideas)
+- [Identity and access](https://github.com/thejoelrobinson/seek-stack/wiki/Identity-and-Access)
 - [Troubleshooting](https://github.com/thejoelrobinson/seek-stack/wiki/Troubleshooting)
